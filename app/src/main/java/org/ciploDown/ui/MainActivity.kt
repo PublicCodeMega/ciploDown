@@ -54,6 +54,7 @@ class MainActivity : AppCompatActivity() {
                     viewModel.updateState(DownloadState.Finished)
                     viewModel.addLog("[OK] Download finished successfully.")
                     showSuccessDialog()
+                    refreshCiploDownFolder()
                 }
                 "CANCELLED" -> {
                     viewModel.updateState(DownloadState.Cancelled)
@@ -309,6 +310,28 @@ class MainActivity : AppCompatActivity() {
         } else {
             checkLoginStep()
         }
+    }
+
+    private fun refreshCiploDownFolder(){
+
+        val downloadDir = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS)
+        val ciploDownDir = File(downloadDir, getString(R.string.app_name))
+
+        if (ciploDownDir.exists() && ciploDownDir.isDirectory){
+            val files = ciploDownDir.listFiles()?.filter {
+                it.isFile && listOf("mp4", "mp3", "m4a").contains(it.extension.lowercase())
+            }?: return
+
+            val filePaths = files.map { it.absolutePath }.toTypedArray()
+
+            MediaScannerConnection.scanFile(
+                this,
+                filePaths,
+                null,
+                null
+            )
+        }
+
     }
 
     private fun checkLoginStep() {
