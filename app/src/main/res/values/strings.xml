@@ -1,0 +1,39 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">ciploDown</string>
+    <string name="btn_clear_logs">Clear System Logs</string>
+    <string name="privacy_title">Privacy &amp; Terms</string>
+    <string name="privacy_content">1. This app does not collect personal data.\n2. All processing is done locally via FFmpeg.\n3. Content downloaded is for personal use only.</string>
+    <string name="progress_status">Processing: %1$d%% (%2$s)</string>
+    <string name="hint_url">Paste link here</string>
+    <string name="btn_analyze">Analyze Video</string>
+    <string name="dialog_quality_title">Choose Format</string>
+    <string name="downloading_status">Working: %1$d%%</string>
+    <string name="notif_channel_name">Download Service</string>
+    <string name="notif_finished_title">Download Finished</string>
+    <string name="notif_finished_msg">File saved in Downloads/ciploDown</string>
+    <string name="notif_action_cancel" tools:ignore="ButtonCase">CANCEL</string>
+    <string name="label_audio">AUDIO</string>
+    <string name="label_video">VIDEO</string>
+    <string name="label_stop">Stop</string>
+    <string name="legal_info">
+        **Quick Links &amp; Legal Information**\n\n
+        • **Storage &amp; Downloads**\n
+        All processed files are securely saved in: **Downloads/ciploDown**\n\n
+        • **Legal Documents**\n
+        By using this app, you agree to our Privacy Policy and Terms of Service.\n\n
+        • **App Updates**\n
+        Ensure you are using the latest version for the best performance.\n\n
+        • **Open Source**\n
+        This is free software! View our source code on GitHub.\n\n
+        *Transparency and user privacy are our top priorities.*\n\n
+        --- \n
+        Version: v1.0.0. [Click Here](https://ciplodown.devciplo.site)
+    </string>
+    <string name="setup_message">
+        To ensure a smooth experience and prevent download failures, please follow these steps:\n\n
+        1. **Enable Notifications**: This allows you to track download progress and prevents the system from killing the background task.\n\n
+        2. **Account Login**: YouTube often blocks anonymous downloads (Bot Detection). Logging into your Google account via our secure window proves you are a real user.\n\n
+        *Note: Your credentials are processed safely by Google and are never stored by this app.*
+    </string>
+    <string name="setup_title">Watch out!</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="hacker_black">#0D0D0D</color>
+    <color name="hacker_dark_gray">#1A1A1A</color>
+    <color name="hacker_green_neon">#FFC400</color>
+    <color name="hacker_green_dark">#3B2F00</color>
+    <color name="hacker_cyan">#00F0FF</color>
+    <color name="hacker_red">#FF003C</color>
+    <color name="yellow">#FFC107</color>
+    <color name="hacker_text_dim">#8C8C8C</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

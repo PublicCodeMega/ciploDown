@@ -1,0 +1,30 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.CiploDown" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/yellow</item>
+        <item name="android:windowBackground">@color/hacker_black</item>
+        <item name="android:statusBarColor">@color/hacker_black</item>
+
+        <item name="android:forceDarkAllowed" >false</item>
+    </style>
+
+    <style name="Theme.CiploDown" parent="Base.Theme.CiploDown" />
+
+    <style name="Theme.Yt2down" parent="Base.Theme.CiploDown" />
+
+    <style name="DialogTransparent" parent="Theme.Material3.Dark.Dialog">
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowMinWidthMajor">90%</item>
+        <item name="android:windowMinWidthMinor">90%</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+
+    <style name="DialogTransparent1" parent="Theme.Material3.Dark.Dialog">
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowMinWidthMajor">80%</item>
+        <item name="android:windowMinWidthMinor">80%</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>
